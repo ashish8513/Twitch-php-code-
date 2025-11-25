@@ -1,0 +1,2 @@
+<?php 
+$myFile="ashish.txt";
